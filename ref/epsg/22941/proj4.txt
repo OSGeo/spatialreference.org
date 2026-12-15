@@ -1,0 +1,1 @@
++proj=tmerc +lat_0=40.75 +lon_0=-103.6 +k=1.000213 +x_0=2895600 +y_0=0 +ellps=GRS80 +units=m +no_defs +type=crs

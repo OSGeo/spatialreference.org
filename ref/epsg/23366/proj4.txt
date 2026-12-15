@@ -1,0 +1,1 @@
++proj=lcc +lat_1=45.5833333333333 +lat_0=45.5833333333333 +lon_0=-123.35 +k_0=1.000045 +x_0=228600 +y_0=76200 +ellps=GRS80 +units=ft +no_defs +type=crs

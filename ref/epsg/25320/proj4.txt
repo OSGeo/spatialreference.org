@@ -1,0 +1,1 @@
++proj=cass +lat_0=5.96467151666667 +lon_0=100.636374988889 +x_0=0 +y_0=0 +ellps=GRS80 +units=m +no_defs +type=crs

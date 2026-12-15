@@ -1,0 +1,1 @@
++proj=omerc +lat_0=30.3333333333333 +lonc=-96.6 +alpha=60 +gamma=60 +k=1.000005 +x_0=1371600 +y_0=304800 +ellps=GRS80 +units=m +no_defs +type=crs
